@@ -1,0 +1,261 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BluePay Dashboard</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#02025f;
+      color:white;
+      min-height:100vh;
+    }
+
+    .top-warning{
+      background:#00004d;
+      padding:10px;
+      text-align:center;
+      font-size:14px;
+      font-weight:bold;
+    }
+
+    .navbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:25px;
+    }
+
+    .profile{
+      display:flex;
+      align-items:center;
+      gap:15px;
+    }
+
+    .avatar{
+      width:55px;
+      height:55px;
+      border-radius:50%;
+      background:white;
+      color:#3366ff;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:30px;
+      font-weight:bold;
+    }
+
+    .dashboard-card{
+      width:95%;
+      margin:auto;
+      background:linear-gradient(to right,#2457ff,#2f69ff);
+      border-radius:25px;
+      padding:35px;
+      margin-top:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .account-number{
+      font-size:32px;
+      font-weight:bold;
+      margin-bottom:30px;
+    }
+
+    .balance-title{
+      font-size:24px;
+      margin-bottom:10px;
+    }
+
+    .balance{
+      font-size:70px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .reward{
+      font-size:24px;
+      margin-bottom:30px;
+      opacity:0.9;
+    }
+
+    .buttons{
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      background:rgba(255,255,255,0.2);
+      border:none;
+      padding:18px 35px;
+      border-radius:15px;
+      color:white;
+      font-size:20px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:rgba(255,255,255,0.35);
+    }
+
+    .menu-grid{
+      margin-top:60px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+      gap:40px;
+      padding:40px;
+      text-align:center;
+    }
+
+    .menu-item{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:15px;
+    }
+
+    .icon{
+      width:80px;
+      height:80px;
+      border-radius:22px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:30px;
+      color:white;
+      font-weight:bold;
+    }
+
+    .orange{ background:#ff8c1a; }
+    .red{ background:#ff4d4d; }
+    .green{ background:#2ecc71; }
+    .blue{ background:#1abcff; }
+    .purple{ background:#9b59ff; }
+    .teal{ background:#1abc9c; }
+    .yellow{ background:#f1b400; }
+    .gray{ background:#95a5a6; }
+
+    .menu-item p{
+      font-size:22px;
+    }
+
+    @media(max-width:768px){
+
+      .balance{
+        font-size:50px;
+      }
+
+      .account-number{
+        font-size:22px;
+      }
+
+      .reward{
+        font-size:18px;
+      }
+
+      .menu-item p{
+        font-size:18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top-warning">
+    Quick 'Buy BPC' and follow directions carefully to get your authentic BPC CODE.
+  </div>
+
+  <div class="navbar">
+
+    <div class="profile">
+      <div class="avatar">R</div>
+      <h1>Hi, reggie</h1>
+    </div>
+
+    <div style="font-size:35px;">🔔</div>
+
+  </div>
+
+  <div class="dashboard-card">
+
+    <div class="account-number">
+      1257428751 | reggie
+    </div>
+
+    <div class="balance-title">
+      Your Balance
+    </div>
+
+    <div class="balance">
+      ₦20,000.00
+    </div>
+
+    <div class="reward">
+      Weekly Rewards: ₦20,000.00
+    </div>
+
+    <div class="buttons">
+      <button class="btn">History</button>
+      <button class="btn">Withdraw</button>
+    </div>
+
+  </div>
+
+  <div class="menu-grid">
+
+    <div class="menu-item">
+      <div class="icon orange">⬜</div>
+      <p>Buy BPC</p>
+    </div>
+
+    <div class="menu-item">
+      <div class="icon red">▶</div>
+      <p>Watch</p>
+    </div>
+
+    <div class="menu-item">
+      <div class="icon green">⬤</div>
+      <p>Airtime</p>
+    </div>
+
+    <div class="menu-item">
+      <div class="icon blue">▬</div>
+      <p>Data</p>
+    </div>
+
+    <div class="menu-item">
+      <div class="icon purple">?</div>
+      <p>Support</p>
+    </div>
+
+    <div class="menu-item">
+      <div class="icon teal">◉</div>
+      <p>Group</p>
+    </div>
+
+    <div class="menu-item">
+      <div class="icon yellow">↗</div>
+      <p>Earn More</p>
+    </div>
+
+    <div class="menu-item">
+      <div class="icon gray">●</div>
+      <p>Profile</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
+```
